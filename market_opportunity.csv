@@ -1,0 +1,72 @@
+genres,total_games,avg_price,avg_positive_reviews,positive_rate_pct,market_status
+"Adventure, Indie, Simulation",8,4.64,4021,94.9,"High Opportunity"
+"Strategy, RPG, Indie",6,9.16,89,93.0,"High Opportunity"
+"Action, Indie, Simulation, Strategy",6,9.16,1260,92.6,"High Opportunity"
+"Action, Adventure, Casual, Indie, RPG",6,7.82,14872,92.6,"High Opportunity"
+"Action, Adventure, Casual, Indie, Strategy",7,7.14,366,92.2,"High Opportunity"
+"Action, Adventure, Indie, RPG, Strategy",6,7.33,1802,91.8,"High Opportunity"
+"Action, Indie, Racing",5,12.59,996,90.8,"High Opportunity"
+"Action, Casual, Indie, Simulation",6,11.16,391,90.7,"High Opportunity"
+"Action, Simulation, Strategy",7,10.71,14576,90.6,"High Opportunity"
+"Action, Simulation",5,15.79,752,90.2,"High Opportunity"
+"Adventure, Indie, RPG, Strategy",8,3.75,1355,89.5,"High Opportunity"
+"Action, Casual, Indie, Sports",8,5.82,96,88.0,"High Opportunity"
+"Action, Adventure, Indie, Simulation",8,5.95,3460,86.8,"High Opportunity"
+"Adventure, Indie, Strategy",8,4.99,170,86.0,"High Opportunity"
+"Action, Adventure, Casual",5,5.34,648,85.2,"High Opportunity"
+"Indie, Simulation",16,6.56,13195,96.7,"Medium Opportunity"
+"Action, Indie, RPG",15,10.99,2370,93.4,"Medium Opportunity"
+"Action, Indie, Strategy",25,9.10,2345,91.5,"Medium Opportunity"
+"Adventure, RPG",14,13.31,820,91.5,"Medium Opportunity"
+"Action, Adventure, RPG",15,13.79,6279,91.4,"Medium Opportunity"
+"Adventure, Indie, RPG",28,6.14,1219,91.3,"Medium Opportunity"
+"Action, Strategy",10,7.29,567,91.0,"Medium Opportunity"
+RPG,18,8.07,1153,90.1,"Medium Opportunity"
+"Indie, Simulation, Strategy",15,17.79,6129,89.2,"Medium Opportunity"
+"Action, Adventure, Casual, Indie",28,3.83,213,88.6,"Medium Opportunity"
+"Action, RPG",14,7.37,12464,86.8,"Medium Opportunity"
+"Action, Indie, Early Access",11,7.00,87,86.7,"Medium Opportunity"
+"Indie, RPG",14,4.46,519,85.2,"Medium Opportunity"
+"Action, Adventure, Indie, RPG",36,7.94,18866,96.8,Saturated
+"Action, Adventure, Indie",89,6.66,1374,93.1,Saturated
+Adventure,43,11.52,764,92.6,Saturated
+"Action, Indie",123,5.76,795,89.8,Saturated
+Strategy,37,17.45,5527,89.8,Saturated
+"Action, Adventure",59,15.37,8298,89.2,Saturated
+Indie,43,5.08,429,89.1,Saturated
+"Action, Casual, Indie",66,4.22,48,88.2,Saturated
+"Adventure, Casual",37,9.15,108,88.2,Saturated
+"Adventure, Casual, Indie",62,6.34,264,88.2,Saturated
+Action,56,15.77,6889,86.8,Saturated
+"Adventure, Indie",94,9.03,821,86.6,Saturated
+"Indie, RPG, Strategy",18,17.66,562,84.6,Saturated
+"Action, Adventure, Indie, Strategy",6,8.83,81,84.5,Saturated
+"Adventure, Casual, Indie, Simulation",7,8.28,100,84.4,Saturated
+"Simulation, Strategy",12,18.78,3828,84.3,Saturated
+"Adventure, Strategy",5,9.99,2681,83.8,Saturated
+"Casual, Simulation",9,6.85,1233,83.7,Saturated
+"Adventure, Casual, Indie, RPG, Strategy",5,5.89,161,83.0,Saturated
+"Adventure, Casual, Indie, Strategy",5,5.19,280,83.0,Saturated
+"RPG, Strategy",6,14.62,976,82.6,Saturated
+"Indie, Strategy",49,8.88,309,82.5,Saturated
+"Casual, Indie, Racing",7,3.85,25,82.1,Saturated
+"Casual, Indie",98,3.76,24,81.4,Saturated
+"Casual, Indie, RPG, Strategy",5,9.99,219,80.9,Saturated
+"Casual, Indie, Strategy",33,3.83,68,79.8,Saturated
+"Action, Indie, Simulation",9,7.60,1100,76.8,Saturated
+Casual,32,5.83,11,76.3,Saturated
+"Adventure, RPG, Strategy",5,13.39,635,76.2,Saturated
+"Casual, Strategy",10,9.40,148,75.9,Saturated
+"Casual, Indie, Simulation, Strategy",6,6.12,61,75.7,Saturated
+"Action, Casual, Indie, Strategy",9,5.21,49,75.5,Saturated
+"Casual, Indie, Simulation",26,8.13,24,71.5,Saturated
+"Casual, Indie, RPG",6,4.19,53,70.3,Saturated
+"Action, Adventure, Massively Multiplayer, RPG, Free To Play",6,0.00,435,68.7,Saturated
+"Action, Casual",12,7.60,7,67.7,Saturated
+Simulation,20,9.07,69,66.5,Saturated
+"Action, Adventure, Indie, RPG, Simulation",9,3.84,264,61.7,Saturated
+"Action, Adventure, Indie, Early Access",6,5.49,3,60.0,Saturated
+"Casual, Indie, Simulation, Sports, Early Access",5,14.99,3,51.7,Saturated
+Racing,6,9.16,138,36.8,Saturated
+"Indie, RPG, Simulation, Strategy",5,10.19,135,29.1,Saturated
+"Casual, Free To Play, Indie",6,0.00,0,NULL,Saturated
